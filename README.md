@@ -1,8 +1,8 @@
 # Matthew Sinclair
 
-**Computer Science graduate student | Data Science, Machine Learning & Statistical Analysis**
+**Computer Science graduate student | Machine Learning & Data Science for Healthcare**
 
-I'm pursuing an M.S. in Computer Science at the University of South Florida. I build projects with Python, SQL, and R that connect data preparation, modeling, and clear presentation of results. My interests include predictive modeling, statistical analysis, and applications that make data easier to explore.
+I'm pursuing an M.S. in Computer Science at the University of South Florida, with a focus on machine learning and data science for healthcare. My work includes CT and CBCT reconstruction research, predictive modeling, and statistical analysis using Python, SQL, and R. I’m interested in applying these methods to medical data and healthcare operations, building on my experience supporting technology in healthcare environments.
 
 ## Featured projects
 
