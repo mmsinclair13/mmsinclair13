@@ -6,17 +6,19 @@ I'm pursuing an M.S. in Computer Science at the University of South Florida. I b
 
 ## Featured projects
 
+### [Medical Appointment No-Show Analysis](https://github.com/mmsinclair13/medical-appointment-no-show-analysis)
+
 ### [Exact-GS Private Review](https://github.com/mmsinclair13/exact-gs-private-review) · Private
 
 ### [Exact-GS Replication](https://github.com/mmsinclair13/exact-gs-replication)
+
+### [LLM Unlearning](https://github.com/mmsinclair13/FailureLLMUnlearning)
 
 ### [Credit Risk Prediction Dashboard](https://github.com/mmsinclair13/credit_risk_web_application_)
 
 A classification project with a Streamlit interface for exploring credit-risk predictions. The modeling notebook compares Decision Tree, Random Forest, and XGBoost models using cross-validation; the application uses a saved Random Forest model.
 
 **Tools:** Python, pandas, NumPy, scikit-learn, XGBoost, Matplotlib, Seaborn, Streamlit, joblib, Jupyter Notebook
-
-### [LLM Unlearning](https://github.com/mmsinclair13/FailureLLMUnlearning)
 
 ### [FinView](https://github.com/mmsinclair13/finview)
 
